@@ -1,0 +1,251 @@
+/* CSS Basics: Selector { property: value; } */
+
+/* Element Selectors */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #222222;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #111111;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111111;
+    margin: 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid darkred;
+    display: inline-block;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: darkred;
+    margin: 0;
+    padding: 0;
+}
+
+h4 {
+    font-size: 16px;
+    font-weight: normal;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: 16px;
+    margin: 0;
+    padding-bottom: 15px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+    padding-bottom: 15px;
+}
+
+li {
+    margin: 0;
+    padding-bottom: 5px;
+}
+
+a {
+    color: darkred;
+    text-decoration: none;
+}
+
+img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid #dddddd;
+}
+
+/* Pseudo-Class Selectors */
+a:hover {
+    color: red;
+}
+
+/* Class Selectors */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar Positioning & Flexbox */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: darkred;
+    border-bottom: 1px solid darkred;
+    padding: 15px 0;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    padding: 0 15px;
+    margin: 0;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffcccc;
+}
+
+/* Header Section */
+.header-section {
+    background-color: #ffffff;
+    padding: 40px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-content {
+    width: 70%;
+}
+
+.tagline {
+    font-size: 18px;
+    color: darkred;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+.contact-info {
+    color: #555555;
+}
+
+.profile-img-container {
+    width: 25%;
+    text-align: right;
+}
+
+/* Main Sections */
+.section {
+    padding: 30px 0;
+    margin-bottom: 10px;
+}
+
+/* ID SELECTORS (Mandatory from Requirements) */
+#summary {
+    margin-top: 10px;
+}
+
+#experience {
+    margin-top: 10px;
+}
+
+#skills {
+    margin-top: 10px;
+}
+
+/* Box-Style Layout */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    padding: 20px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.card:hover {
+    background-color: #f9f9f9;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 15px;
+}
+
+.card-title {
+    width: 70%;
+}
+
+.card-date {
+    width: 30%;
+    text-align: right;
+    color: #555555;
+}
+
+.card-body {
+    padding-top: 5px;
+}
+
+.card-body ul {
+    padding-bottom: 0px;
+}
+
+/* Side by Side layout for Competitions & Hobbies (Basic Flexbox) */
+.flex-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.column-half {
+    width: 48%;
+}
+
+/* Skills Table */
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+
+.skills-table th, 
+.skills-table td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.skills-table th {
+    background-color: #f5f5f5;
+    color: #333333;
+    font-weight: bold;
+    width: 30%;
+}
+
+.skills-table td {
+    color: #555555;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background-color: #eeeeee;
+    border-top: 1px solid #dddddd;
+    padding: 30px 0;
+    margin-top: 20px;
+}
